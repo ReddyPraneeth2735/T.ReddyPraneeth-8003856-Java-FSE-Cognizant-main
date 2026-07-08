@@ -1,4 +1,4 @@
-# Deepak-A-8000905-Java-FSE-Cognizant
+# T.ReddyPraneeth-8003856-Java-FSE-Cognizant
 
 ### **Cognizant Digital Nurture 5.0 – Java (FSE)**
 
@@ -36,7 +36,7 @@ This repository documents my learning journey through the **Cognizant Digital Nu
 ## Repository Structure
 
 ```text
-📦 Deepak-A-8000905-Java-FSE-Cognizant
+📦 T.ReddyPraneeth-8003856-Java-FSE-Cognizant
 │
 ├── 📁 Week-1
 ├── 📁 Week-2
@@ -61,14 +61,4 @@ This repository documents my learning journey through the **Cognizant Digital Nu
 
 ---
 
-<div align="center">
 
-### Deepak A
-
-**B.Tech – Computer Science & Business Systems**
-
-[GitHub](https://github.com/Deepak-adev) • [LinkedIn](https://www.linkedin.com/in/deepakcsbs)
-
-*"Code. Learn. Build. Improve."*
-
-</div>
